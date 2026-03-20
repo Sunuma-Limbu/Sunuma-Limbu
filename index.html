@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tej_app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="outer_container">
+        <h1 class="heading">TEJ Application Project</h1>
+        <hr/>
+        <div class="inner_container">
+            <h3>Samosa</h3>
+            <div>
+                <label>Price:</label>
+                <input type="number" id="pricesamosa"/>
+            </div>
+            <div>
+                <label>Quantity:</label>
+                <button onclick="increase('qtysamosa')">+</button>
+                <span id="qtysamosa" min="0">0</span>
+                <button onclick="decrease('qtysamosa')">-</button>
+            </div>
+            <div>
+                <label>Total:</label>
+                <span id="totalsamosa">0</span>
+            </div>
+        </div>
+        <hr/>
+        <div class="inner_container">
+            <h3>Tea</h3>
+            <div>
+                <label>Price:</label>
+                <input type="number" id="pricetea"/>
+            </div>
+            <div>
+                <label>Quantity:</label>
+                <button onclick="increase('qtytea')">+</button>
+                <span id="qtytea" min="0">0</span>
+                <button onclick="decrease('qtytea')">-</button>
+            </div>
+            <div>
+                <label>Total:</label>
+                <span id="totaltea">0</span>
+            </div>   
+        </div>
+        <hr/>
+        <div class="inner_container">
+            <div>
+                <label>Total price:</label>
+                <span id="totalprice">0</span>
+            </div>
+            <div>
+                <label>Vat(13%):</label>
+                <span id="totalvat">0</span>
+            </div>
+            <div>
+                <label>Tip(10%):</label>
+                <span id="totaltip">0</span>
+            </div>
+        </div>
+        <hr/>
+        <div class="inner_container">
+            <div>
+                <label>Grand total:</label>
+                <span id="allprice">0</span>
+            </div>
+            <button onclick="finaltotal()">Calculate grand total</button>
+            <br>
+            <button onclick="submitBill()">Submit Bill</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
